@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LinguaStep</string>
+    <string name="app_tagline">Learn a language one word at a time</string>
+    <string name="language_prompt">I want to learn</string>
+    <string name="start_lesson">Start lesson</string>
+    <string name="take_quiz">Take quiz</string>
+    <string name="reset_progress">Reset progress</string>
+    <plurals name="progress_summary">
+        <item quantity="one">%1$d of %2$d word learned • Best quiz: %3$d%%</item>
+        <item quantity="other">%1$d of %2$d words learned • Best quiz: %3$d%%</item>
+    </plurals>
+    <string name="reset_confirmation">Reset all lesson and quiz progress for %1$s?</string>
+    <string name="lesson_title">Lesson: %1$s</string>
+    <string name="word_position">Word %1$d of %2$d</string>
+    <string name="mark_as_learned">Mark as learned</string>
+    <string name="learned">Learned</string>
+    <plurals name="learned_count">
+        <item quantity="one">%1$d of %2$d word learned</item>
+        <item quantity="other">%1$d of %2$d words learned</item>
+    </plurals>
+    <string name="next_word">Next word</string>
+    <string name="finish_lesson">Finish lesson</string>
+    <string name="quiz_title">Quiz: %1$s</string>
+    <string name="question_progress">Question %1$d of %2$d</string>
+    <string name="quiz_question_prompt">What does %1$s mean in %2$s?</string>
+    <string name="check_answer">Check answer</string>
+    <string name="next_question">Next question</string>
+    <string name="see_results">See results</string>
+    <string name="choose_answer">Choose an answer</string>
+    <string name="correct_answer">Correct!</string>
+    <string name="incorrect_answer">Not quite. The correct answer is %1$s.</string>
+    <string name="quiz_complete">Quiz complete</string>
+    <string name="your_score">Score: %1$d / %2$d</string>
+    <string name="best_score">Best score: %1$d%%</string>
+    <string name="back_to_home">Back to home</string>
+</resources>
